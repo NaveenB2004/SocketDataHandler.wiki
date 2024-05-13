@@ -1,5 +1,3 @@
-# Socket Data Handler
-
 `Socket Data Handler` is basically a `communication protocol`, that is written in `Java` language. As the basic meaning
 of the `protocol`, this will help users to communicate between other socket connections with a specific method. This is
 not bound to the `text` based communication. In core, it's all about `bytes`. But don't worry, you don't need to work
@@ -7,20 +5,19 @@ directly with bytes! Also, **if you need to use another programming language as 
 just need to follow the order of this `protocol` and implement it in other languages. Also note that **this library is
 just an `IO` tool. So, you still need to work on your network security and data encryption parts.**
 
-- [Socket Data Handler](#socket-data-handler)
-    - [Why?](#why)
-    - [Import? It's easy!](#import-its-easy)
-    - [Usage](#usage)
-    - [Contributions](#contributions)
-    - [Issues](#issues)
-    - [License](#license)
+- [Why?](#why)
+- [Import? It's easy!](#import-its-easy)
+- [Usage](#usage)
+- [Contributions](#contributions)
+- [Issues](#issues)
+- [License](#license)
 
 ## Why?
 
 Socket Data Handler is a fully managed communication library. It means this library helps you to lower the pain of
 using the default socket input and output mechanism. This library is working on top of that default system but
 managed in every possible way (that I can find and develop with my knowledge and experience XD). If you wish to see
-how, please take a look at the [developer docs](Developer%20Guids.md).
+how, please take a look at the [developer docs][dev_docs].
 
 ## Import? It's easy!
 
@@ -36,27 +33,31 @@ You can find most of the import snippets for project managers from there. For `M
 <dependency>
     <groupId>io.github.naveenb2004</groupId>
     <artifactId>SocketDataHandler</artifactId>
-    <version><!-- set version --></version>
+    <version><!-- version --></version>
 </dependency>
 ```
 
 ## Usage
 
-- Please refer to the [user guids](User%20Guids.md) to know how this library is going to make your work easy 😎. If
-  you feel too lazy to read docs (not recommended), here are [some example codes](Docs/SampleProject) for you!
-- Please refer to the [developer guids](Developer%20Guids.md) to know how developers are going to smile (or maybe laugh
-  at
-  me) 😁.
+- Please refer to the [user guids][user_docs] to know how this library is going to make your work easy 😎. If
+  you feel too lazy to read docs (not recommended), here are [some example codes][sample_codes] for you!
+- Please refer to the [developer guids](Developer%20Guids.md) to know how developers are going to smile 😁.
 
 ## Contributions
 
-Hey, feel free to fork and [open pull requests](https://github.com/NaveenB2004/SocketDataHandler/pulls) to this repo!
+Feel free to fork and [open pull requests](https://github.com/NaveenB2004/SocketDataHandler/pulls) to this repo!
 Let's make it better!
 
 ## Issues
 
-Any issue? Feel free to slap me [here!](https://github.com/NaveenB2004/SocketDataHandler/issues)
+Any issue? Feel free to report [here!](https://github.com/NaveenB2004/SocketDataHandler/issues)
 
 ## License
 
 [Copyright 2024 Naveen Balasooriya](https://github.com/NaveenB2004/SocketDataHandler/blob/master/LICENSE)
+
+[user_docs]: 01.%20User%20Guids.md
+
+[dev_docs]: 02.%20Developer%20Guids.md
+
+[sample_codes]: https://github.com/NaveenB2004/SocketDataHandler/SampleProject
