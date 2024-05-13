@@ -52,8 +52,8 @@ Any issue? Feel free to report [here!](https://github.com/NaveenB2004/SocketData
 
 [Copyright 2024 Naveen Balasooriya](https://github.com/NaveenB2004/SocketDataHandler/blob/master/LICENSE)
 
-[user_docs]: 01.%20User%20Guids.md
+[user_docs]: https://github.com/NaveenB2004/SocketDataHandler/wiki/01.-User-Guids
 
-[dev_docs]: 02.%20Developer%20Guids.md
+[dev_docs]: https://github.com/NaveenB2004/SocketDataHandler/wiki/02.-Developer-Guids
 
 [sample_codes]: https://github.com/NaveenB2004/SocketDataHandler/SampleProject
