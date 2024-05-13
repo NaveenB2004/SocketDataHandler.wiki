@@ -58,4 +58,4 @@ Any issue? Feel free to slap me [here!](https://github.com/NaveenB2004/SocketDat
 
 ## License
 
-[Copyright 2024 Naveen Balasooriya](LICENSE)
+[Copyright 2024 Naveen Balasooriya](https://github.com/NaveenB2004/SocketDataHandler/blob/master/LICENSE)
