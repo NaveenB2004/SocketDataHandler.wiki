@@ -1,16 +1,11 @@
+## Socket Data Handler
+
 `Socket Data Handler` is basically a `communication protocol`, that is written in `Java` language. As the basic meaning
 of the `protocol`, this will help users to communicate between other socket connections with a specific method. This is
 not bound to the `text` based communication. In core, it's all about `bytes`. But don't worry, you don't need to work
 directly with bytes! Also, **if you need to use another programming language as the client or server, yes you can!** You
 just need to follow the order of this `protocol` and implement it in other languages. Also note that **this library is
 just an `IO` tool. So, you still need to work on your network security and data encryption parts.**
-
-- [Why?](#why)
-- [Import? It's easy!](#import-its-easy)
-- [Usage](#usage)
-- [Contributions](#contributions)
-- [Issues](#issues)
-- [License](#license)
 
 ## Why?
 
@@ -23,7 +18,8 @@ how, please take a look at the [developer docs][dev_docs].
 
 [![Central Repository](https://img.shields.io/maven-central/v/io.github.naveenb2004/SocketDataHandler
 )](https://central.sonatype.com/artifact/io.github.naveenb2004/SocketDataHandler)
-[![Minimum JDK version](https://img.shields.io/badge/Minumum_JDK-v11-green)](#)\
+[![Minimum JDK version](https://img.shields.io/badge/Minumum_JDK-v11-green)](https://jdk.java.net/java-se-ri/11-MR2)
+
 If you are using project managers like `Maven`, `Gradle` etc., please take a look at
 the [Central repository page for this project](https://central.sonatype.com/artifact/io.github.naveenb2004/SocketDataHandler).
 You can find most of the import snippets for project managers from there. For `Maven`:
@@ -41,7 +37,7 @@ You can find most of the import snippets for project managers from there. For `M
 
 - Please refer to the [user guids][user_docs] to know how this library is going to make your work easy 😎. If
   you feel too lazy to read docs (not recommended), here are [some example codes][sample_codes] for you!
-- Please refer to the [developer guids](Developer%20Guids.md) to know how developers are going to smile 😁.
+- Please refer to the [developer guids][dev_docs] to know how developers are going to smile 😁.
 
 ## Contributions
 
